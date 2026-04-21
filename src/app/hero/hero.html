@@ -1,0 +1,17 @@
+<section class="text-center py-5 bg-dark text-white min-vh-100 d-flex flex-column justify-content-center">
+  <div class="mb-5">
+    <h1 class="display-3 fw-bold">Welcome to FoodHub</h1>
+    <p class="lead text-white-50">Delicious food, delivered with love</p>
+  </div>
+
+  <div class="container p-5 rounded shadow-lg w-75" style="background-color: #1a1a1a; border: 1px solid #a855f7;">
+    <h2 class="mb-4" style="color: #a855f7;">Book a Table</h2>
+    <div class="d-flex gap-2 mb-4 justify-content-center">
+      <input type="text" class="form-control py-3 w-25" placeholder="Name">
+      <input type="email" class="form-control py-3 w-50" placeholder="Email Address">
+    </div>
+    <button class="btn btn-lg px-5 fw-bold" 
+            style="background-color: #ff6600; color: white;" 
+            (click)="onReserve()">Reserve Now</button>
+  </div>
+</section>

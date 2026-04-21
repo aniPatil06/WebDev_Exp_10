@@ -1,0 +1,14 @@
+<section class="bg-dark text-white py-5 min-vh-100">
+  <div class="container text-center">
+    <h2 class="mb-5" style="color: #a855f7;">Our Menu</h2>
+    <div class="row justify-content-center">
+      <div class="col-md-5 mb-4" *ngFor="let item of menuItems">
+        <div class="card bg-dark text-white p-4 shadow h-100" style="border: 1px solid #a855f7;">
+          <h3 class="fw-bold">{{ item.name }}</h3>
+          <p class="display-6 text-warning my-3">{{ item.price }}</p>
+          <button class="btn btn-warning w-50 mx-auto fw-bold" style="background-color: #ff6600; color: white; border: none;">Order Now</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
